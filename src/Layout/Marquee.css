@@ -1,0 +1,18 @@
+.marquee-line {
+    position: relative;
+    background-image: url("C:\Users\HP\Desktop\fullstack-front\src\Assets\background.jpg"); /* Adjust the path as needed */
+    background-size: cover;
+    background-color: #007bff; /* Background color of the marquee */
+    color: #ffffff; /* Text color */
+    padding: 27px 0;
+    text-align: center;
+    
+    font-size: 1.2rem;
+    font-weight: bold;
+    z-index: 1; /* Ensure it is above other content */
+  }
+  
+  .marquee-line marquee {
+    color: #fcff46; /* Text color inside the marquee */
+  }
+  

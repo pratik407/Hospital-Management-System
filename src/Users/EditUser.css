@@ -1,0 +1,140 @@
+
+
+.form-background{
+    background-image: url("C:\Users\HP\Desktop\fullstack-front\src\Assets\form2-background.jpeg");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+/* Form hover effect */
+.add-user-form:hover {
+    transform: scale(1.03); /* Slight enlargement on hover */
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3); /* More prominent shadow on hover */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth animation for hover effects */
+}
+
+/* Heading styles */
+h2.text-center {
+    font-size: 2rem; /* Larger font size for the heading */
+    color: #007bff; /* Bright blue for contrast */
+    font-family: 'Arial', sans-serif; /* Clear, readable font */
+    font-weight: bold; /* Emphasize the heading */
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out; /* Smooth transition for hover effects */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* Subtle shadow for better visibility */
+    margin-bottom: 1.5rem; /* Space below the heading */
+}
+
+/* Hover effect for heading */
+h2.text-center:hover {
+    color: #0056b3; /* Darker blue on hover */
+    transform: scale(1.05); /* Slight enlargement */
+}
+
+/* Form group styling */
+.form-group {
+    margin-bottom: 1.5rem; /* Spacing between form fields */
+}
+
+/* Input and select field styling */
+.form-group input, .form-group select {
+    padding-left: 15px; /* Padding for text readability */
+    border-radius: 5px; /* Rounded corners */
+    border: 1px solid #ced4da; /* Soft border */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Focus transition */
+    width: 100%; /* Ensure full width for inputs */
+}
+
+/* Input focus effect */
+.form-group input:focus, .form-group select:focus {
+    border-color: #007bff; /* Bright blue border on focus */
+    box-shadow: 0px 0px 8px rgba(0, 123, 255, 0.4); /* Subtle glow on focus */
+}
+
+/* Placeholder styling */
+.form-group input::placeholder, .form-group select::placeholder {
+    color: #6c757d; /* Lighter text for placeholder */
+    font-style: italic; /* Italic placeholder text */
+}
+
+/* Hide placeholder on focus */
+.form-group input:focus::placeholder {
+    color: transparent; /* Hide placeholder on focus */
+}
+
+/* Styling for inline fields like Blood Group and Gender */
+.form-group-inline {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Space between fields */
+}
+
+/* Gender radio buttons styling */
+.form-check-inline {
+    margin-top: 8px; /* Align radio buttons with other fields */
+}
+
+.form-check-label {
+    margin-right: 10px; /* Space between labels */
+}
+
+/* Button styles */
+.btn-primary, .btn-secondary {
+    border-radius: 8px; /* Rounded button corners */
+    font-size: 1rem; /* Standard button text size */
+    padding: 10px 20px; /* Padding inside the buttons */
+    width: 100%; /* Full width on mobile */
+    max-width: 150px; /* Limit button width on larger screens */
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out, transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth hover effects */
+    display: inline-block;
+    text-align: center; /* Center button text */
+    margin: 10px 5px; /* Spacing between buttons */
+}
+
+/* Primary button */
+.btn-primary {
+    background-color: #28a745; /* Green color for the primary button */
+    border-color: #28a745;
+}
+
+/* Primary button hover effect */
+.btn-primary:hover {
+    background-color: #218838; /* Darker green on hover */
+    color: #fff; /* White text on hover */
+    transform: scale(1.05); /* Slight enlargement */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); /* More prominent shadow */
+}
+
+/* Secondary button */
+.btn-secondary {
+    background-color: #6c757d; /* Grey for the secondary button */
+    border-color: #6c757d;
+}
+
+/* Secondary button hover effect */
+.btn-secondary:hover {
+    background-color: #5a6268; /* Darker grey on hover */
+    color: #fff; /* White text on hover */
+    transform: scale(1.05); /* Slight enlargement */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); /* More prominent shadow */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .add-user-form {
+        width: 90%; /* Full width with some padding on mobile */
+    }
+
+    h2.text-center {
+        font-size: 1.8rem; /* Slightly smaller heading for mobile */
+    }
+
+    .form-group-inline {
+        flex-direction: column; /* Stack elements vertically on mobile */
+    }
+
+    .form-check-inline {
+        margin-left: 0; /* Remove extra margin on mobile */
+    }
+}

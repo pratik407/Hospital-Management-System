@@ -1,0 +1,19 @@
+.pscontainer {   
+    background-image: url("C:\Users\HP\Desktop\fullstack-front\src\Assets\patient-selection-back.jpg"); /* Replace with the correct path */
+    background-size: cover; /* Ensures the image covers the container */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents repetition of the background */
+    height: 73vh; /* Optional: Set a height for the container */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-psdanger{
+    background-color: #dc3545;
+    margin-top: 2%;
+    border: none;
+    width: 48%;
+    height: 79%;
+}

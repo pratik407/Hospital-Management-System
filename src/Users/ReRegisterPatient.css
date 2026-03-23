@@ -1,0 +1,79 @@
+/* Set the full page container */
+.re-register-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+    margin-bottom: 232px;
+  }
+  
+  /* Form title styling */
+  .re-register-container h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* Set form width and spacing */
+  .patient-form {
+    width: 100%;
+  }
+  
+  .patient-form .form-group {
+    margin-bottom: 1.5rem;
+  }
+  
+  .patient-form .form-control {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Buttons styling */
+  .patient-form .btn {
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+  }
+  .btn-cdanger {
+    background-color: #dc3545;
+    border: none;
+    width: 48%;
+    margin-left: 4%;
+    transition: background-color 0.3s;
+}
+
+.btn-cdanger:hover {
+    background-color: #c82333; /* A darker shade for hover */
+}
+
+.btn-fprimary {
+    background-color: #22a954;
+    border: none;
+    width: 48%;
+    transition: background-color 0.3s;
+}
+
+.btn-fprimary:hover {
+    background-color: #1e7e34; /* A darker shade for hover */
+}
+
+  /* Error message styling */
+  .text-danger {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  
+  /* Align the buttons side-by-side */
+  .button-group {
+    display: flex;
+    justify-content: space-between;
+  }
+  

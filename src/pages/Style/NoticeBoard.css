@@ -1,0 +1,67 @@
+/* NoticeBoard.css */
+
+/* Define the scrolling animation */
+@keyframes scrollUp {
+    0% {
+      transform: translateY(100%);
+    }
+    100% {
+      transform: translateY(-100%);
+    }
+  }
+  
+  .notice-board {
+    position: absolute;
+    right: 20px; /* Position from the right */
+    top: 70%; /* Center vertically */
+    transform: translateY(-50%); /* Adjust vertical center */
+    bottom: 10%;
+    width: 300px; /* Wider width */
+    height: 300px; /* Fixed height to accommodate scrolling */
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.7); /* Increased transparency */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* More pronounced shadow */
+    
+    z-index: 2; /* Ensure it's above other content */
+    font-family: 'Arial', sans-serif; /* Change font family */
+    overflow: hidden; /* Hide overflow to keep it neat */
+
+  }
+  
+  
+  .notice-board h2 {
+    margin-top: 0;
+    font-size: 1.7rem; /* Larger font size */
+    color: #ff2c2c; /* Blue color for the heading */
+    font-weight: bold; /* Bold font weight */
+    background-color: hsl(209, 100%, 84%);    /* Change this to your desired background color */
+    padding: 10px; /* Optional: Add some padding for better spacing */
+    border-radius: 10px; /* Optional: Round the corners of the background */
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* More pronounced shadow */
+
+    }
+  
+  
+
+  
+  .notice-content {
+    height: calc(100% - 2.2rem); /* Adjust height to account for heading and padding */
+    overflow: hidden; /* Hide overflow for the content area */
+    position: relative;
+    
+  }
+  
+  .notice-content ul {
+    list-style-type: disc; /* Change list style to disc */
+    padding-left: 20px; /* Indent list items */
+    margin: 0;
+    animation: scrollUp 10s linear infinite; /* Apply scrolling animation */
+  }
+  
+  .notice-content li {
+    margin-bottom: 12px; /* Slightly larger margin between items */
+    color: #333; /* Darker text color for better readability */
+    font-size: 1rem; /* Adjust font size */
+  }
+  

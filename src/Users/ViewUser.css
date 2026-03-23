@@ -1,0 +1,50 @@
+.view-user-container {
+  background-image: url("C:/Users/HP/Desktop/fullstack-front/src/Assets/more-info-bg-3.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  
+  padding: 20px;
+}
+
+.card-container {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  width: 100%; /* Increased width */
+  max-width: 1800px; /* Maximum width for larger screens */
+  margin-left: 90%;
+}
+
+.card {
+  width: 100%;
+}
+
+.custom-text {
+  font-weight: bold;
+  font-size: 20px;
+  font-family: 'Arial', sans-serif;
+  font-style: italic;
+}
+
+.list-group-item {
+  font-size: 16px;
+  padding: 12px 20px;
+  border: none;
+}
+
+.action-buttons {
+  text-align: center;
+}
+
+.action-buttons .btn {
+  width: 160px;
+  margin-top: 20px;
+}
+
+.action-buttons .btn + .btn {
+  margin-left: 10px;
+}

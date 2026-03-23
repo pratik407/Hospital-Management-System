@@ -1,0 +1,153 @@
+.hero-section {
+  position: relative;
+  background-image: url("C:/Users/HP/Desktop/fullstack-front/src/Assets/background2.jpg");
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* This spaces the image slider and notice board */
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.hero-content {
+  position: absolute;
+  color: white; /* New text color, adjust as needed */
+  text-align: center;
+  z-index: 2;
+  top: 40%;
+  left: 55%;
+  transform: translate(-50%, -50%);
+  font-family: 'Roboto', sans-serif; /* Change to a different font */
+  font-size: 2rem; /* Optional: adjust the font size */
+}
+
+
+.image-slider {
+  position: absolute;
+  left: 1%; /* Position from the left */
+  top: 45%;
+  bottom: 10%;
+  width: 500px; /* Increase width for a larger slider */
+  height: 180px; /* Increase height for a larger slider */
+  z-index: 5;
+  overflow: hidden; /* Hide overflow to keep it neat */
+  border-radius: 8px; /* Optional: adds rounded corners */
+  box-shadow: 0 40px 10px rgba(0, 0, 0, 0.2); /* Optional: adds shadow for better visibility */
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%; /* Make sure the image covers the entire slider area */
+  object-fit: cover; /* Maintain aspect ratio and cover the area */
+}
+
+
+.notice-board {
+  position: absolute;
+  right: 10%;
+  width: 350px; /* Adjust width */
+  height: auto; /* Allow height to adjust based on content */
+  background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent background */
+  padding: 20px;
+  border-radius: 8px;
+  z-index: 3;
+  color: white;
+  text-align: left;
+}
+
+.notice-board h3 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.notice-board ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.notice-board li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.footer {
+  background-color: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.social-icons i {
+  margin-right: 10px;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10; /* Ensures the navbar stays on top of other content */
+ 
+}
+
+/*Navjeevan Hospital*/
+@keyframes fadeInSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content h1 {
+  animation: fadeInSlideUp 2s ease-in-out;
+}
+
+/*Doctor Image css*/
+.middle-image-container {
+  text-align: center; /* Center align the image */
+  margin: 20px 0; /* Add some space above and below the image */
+}
+
+.middle-image {
+  max-width: 100%; /* Ensure image is responsive */
+  height: auto; /* Maintain aspect ratio */
+  border-radius: 8px; /* Optional: rounded corners */
+}
+
+.vertical-container
+{
+  display: flex;
+  flex-direction: row;
+}
+.vertical-container{
+
+  margin: 200px;
+  margin-top: 20px;
+}
+
+.vertical-content-container{
+  color: #5d5d5d;
+  text-align: left;
+  font-size: 20px;
+  margin: 70px;
+
+  
+}
+
+.chairman-message {
+  color: #222;
+  margin-top: 80px; /* Adjust this value as needed */
+  margin-bottom: 0;
+}
+
+.align-left {
+  text-align: left;
+  margin-left: 225px;
+}

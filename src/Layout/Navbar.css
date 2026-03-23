@@ -1,0 +1,100 @@
+/* Custom navbar styles */
+.custom-navbar {
+  background-color: #343a40; /* Dark background color */
+  border-bottom: 2px solid #ff6347; /* Optional: Adds a bottom border */
+  padding: 0.25rem 1rem; /* Reduced padding to lower the height */
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link,
+.custom-navbar .dropdown-toggle,
+.custom-navbar .navbar-toggler-icon {
+  color: #ffffff; /* Text color */
+  padding: 0.25rem 0.5rem; /* Reduced padding for elements to decrease navbar height */
+}
+
+.custom-navbar .nav-link.active {
+  color: #ff6347; /* Color for the active link */
+}
+
+.custom-navbar .dropdown-menu {
+  background-color: #343a40; /* Dropdown background */
+  border: none; /* Remove border */
+}
+
+.custom-navbar .dropdown-item {
+  color: #ffffff; /* Dropdown item color */
+}
+
+.custom-navbar .dropdown-item:hover {
+  background-color: #ff6347; /* Hover color for dropdown items */
+}
+
+.custom-navbar .btn-outline-success,
+.custom-navbar .btn-secondary {
+  color: #ffffff; /* Button text color */
+  border-color: #ff6347; /* Button border color */
+}
+
+.custom-navbar .btn-outline-secondary {
+  color: #ffffff; /* Button text color */
+  border-color: #ff6347; /* Button border color */
+}
+
+/* Custom styles for buttons */
+.custom-navbar .btn {
+  height: 32px; /* Reduced button height */
+  min-width: 100px; /* Adjusted width */
+  font-size: 14px; /* Adjust font size as needed */
+  padding: 0 10px; /* Reduced padding */
+}
+
+.custom-navbar .form-control {
+  height: 32px; /* Reduced height for search bar */
+  background-color: #212529; /* Search bar background */
+  color: #ffffff; /* Search bar text color */
+  border: 1px solid #ff6347; /* Search bar border color */
+  caret-color: #ffffff; /* Caret color */
+}
+
+.custom-navbar .form-control::placeholder {
+  color: #ffffff; /* Placeholder text color */
+  opacity: 0.8; /* Optional: Adjust the opacity of the placeholder text */
+}
+
+.custom-navbar .btn img.logout-image {
+  width: 24px; /* Adjust size as needed */
+  height: auto; /* Maintain aspect ratio */
+  display: block; /* Removes any extra space below the image */
+}
+
+.custom-navbar .btn {
+  display: inline-flex; /* Ensure it behaves like a button */
+  align-items: center; /* Center content vertically */
+  justify-content: center; /* Center content horizontally */
+  border: none; /* Remove default button border */
+  padding: 0; /* Remove padding */
+  width: 32px; /* Reduced size */
+  height: 32px; /* Reduced size */
+  background-size: cover; /* Ensure the image covers the button */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Prevent image repeat */
+}
+
+.custom-navbar .logout-button {
+  background-image: url("C:\Users\HP\Desktop\fullstack-front\src\Assets\logout2.png"); /* Path to your image */
+  cursor: pointer; /* Show pointer cursor on hover */
+  width: 32px; /* Reduced width */
+  height: 32px; /* Reduced height */
+  background-size: cover; /* Ensure the image covers the button */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Prevent image repeat */
+  margin-top: 5px; /* Adjust margin */
+  border: none; /* Remove border */
+  padding: 0; /* Remove padding */
+}
+
+/* Optional: add hover effects if desired */
+.custom-navbar .logout-button:hover {
+  opacity: 0.8; /* Slightly change opacity on hover */
+}
